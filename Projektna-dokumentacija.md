@@ -1,1 +1,1 @@
-Ovdje se nalazi projektna dokumentacija.
+Ovdje se nalazi projektna dokumentacija. Ona obuhvaća podatke vezane uz razvoj aplikacije i tok projekta. Projektna dokumentacija obuhvaćat će datume koji su važni pri izradi aplikacije. Projektna dokumentacija pisat će se kako razvoj teče i sadržavat će skice, nacrte i slike predložene od strane ravnateljice doma.
