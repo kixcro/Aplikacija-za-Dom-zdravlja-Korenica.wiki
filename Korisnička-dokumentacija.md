@@ -1,1 +1,1 @@
-Ovdje se nalazi korisnička dokumentacija aplikacije.
+Ovdje se nalazi korisnička dokumentacija aplikacije. Ona obuhvaća korisnicima potrebne podatke za ispravno korištenje svih dijelova aplikacije, te sadrži objašnjenja pojedinih funkcionalnosti.
