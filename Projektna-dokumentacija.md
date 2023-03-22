@@ -9,3 +9,5 @@ U tablici ispod bit će navedene glavne funkcionalnosti aplikacije i njihova obj
 | F03 | Prikaz slobodnih i zauzetih sanitetskih vozila | Funkcionalnost za prikaz slobodnih i zauzetih sanitetskih vozila omogućuje korisnicima pregled sanitetskih vozila koja Dom zdravlja ima na raspolaganju. Vozila su šifrirana prema registracijskoj oznaci vozila. Administratoru je moguće dodavati i micati vozila iz popisa vozila. Klikom na određeno vozilo, mogu se vidjeti nalozi vezani uz odabrano vozilo na trenutni dan. 
 | F04 | Pregled unesenih putnih naloga |
 ## 1.1. F01 - Unos novog putnog naloga
+Funkcionalnost _Unos novog putnog naloga_ je najvažnija funkcionalnost aplikacije i središnji dio programa. 
+Unos novog putnog naloga omogućuje korisnicima (u nastavku doktori) unos putnog naloga za jednog pacijenta. Sa glavne forme, pritiskom na gumb _Novi nalog_, otvara se forma za unošenje putnog naloga. Prva skica forme napravljena u alatu Figma, prikazana je na slici ispod.
