@@ -11,3 +11,4 @@ U tablici ispod bit će navedene glavne funkcionalnosti aplikacije i njihova obj
 ## 1.1. F01 - Unos novog putnog naloga
 Funkcionalnost _Unos novog putnog naloga_ je najvažnija funkcionalnost aplikacije i središnji dio programa. 
 Unos novog putnog naloga omogućuje korisnicima (u nastavku doktori) unos putnog naloga za jednog pacijenta. Sa glavne forme, pritiskom na gumb _Novi nalog_, otvara se forma za unošenje putnog naloga. Prva skica forme napravljena u alatu Figma, prikazana je na slici ispod.
+![](https://raw.githubusercontent.com/kixcro/Aplikacija-za-Dom-zdravlja-Korenica/main/Dokumentacija/Novi%20nalog%20form_ver1.png)
