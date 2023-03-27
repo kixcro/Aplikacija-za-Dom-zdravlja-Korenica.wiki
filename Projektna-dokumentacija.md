@@ -1,7 +1,7 @@
 Ovdje se nalazi projektna dokumentacija. Ona obuhvaća podatke vezane uz razvoj aplikacije i tok projekta. Projektna dokumentacija opisivat će se kako razvoj teče i sadržavat će skice, nacrte i slike predložene od strane projektanta i ravnateljice doma.
 
 # 1. Glavne funkcionalnosti aplikacije
-U tablici ispod bit će navedene glavne funkcionalnosti aplikacije i njihova objašnjenja.
+U tablici ispod navedene su glavne funkcionalnosti aplikacije i njihova objašnjenja.
 | Oznaka | Funkcionalnost | Objašnjenje |
 | --- | --- | --- |
 | F01 | Unos novog putnog naloga | Najvažnija funkcionalnost aplikacije omogućuje korisnicima unos novog putnog naloga u bazu podataka. Putni nalog se sastoji od sljedećih podataka: ime i prezime pacijenta, datum i vrijeme pretrage, odredište (_bolnica u koju se pacijent vozi sanitetskim vozilom_), polazište (_adresa na kojoj će sanitetsko vozilo preuzeti pacijenta_), šifra (_registracijska oznaka_) sanitetskog vozila i napomena (_koju doktor ostavlja kolegama u slučaju potreba za promjenama_). Prilikom unosa punog naloga, u slučaju preopterećenosti odabranog sanitetskog vozila, pojavljuje se poruka da je odabrano sanitetsko vozilo preopterećeno.
